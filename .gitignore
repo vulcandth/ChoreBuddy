@@ -1,0 +1,35 @@
+# PHP dependencies
+/vendor/
+/vendor-bin/
+composer.phar
+
+# Environment & credentials
+.env
+.env.*
+config/*.local.php
+config/*.env.php
+
+# IDE/editor files
+/.idea/
+.vscode/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Logs & cache
+/storage/logs/
+/storage/framework/cache/
+*.log
+.php-cs-fixer.cache
+
+# Node/build artifacts
+/node_modules/
+/public/build/
+/dist/
+
+# Misc
+*.tmp
+*.swp
+~$*

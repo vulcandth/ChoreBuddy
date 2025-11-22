@@ -1,0 +1,84 @@
+:root {
+    --cb-primary: #2563eb;
+    --cb-primary-dark: #1d4ed8;
+    --cb-surface: #ffffff;
+    --cb-muted: #6b7280;
+}
+
+body {
+    font-family: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #f8fafc;
+    color: #0f172a;
+}
+
+main {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.hero-section {
+    background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(25, 118, 210, 0.12));
+    border: 1px solid rgba(15, 23, 42, 0.05);
+    border-radius: 1.5rem;
+}
+
+.card.shadow-sm {
+    border: 0;
+    border-radius: 1rem;
+}
+
+.table-responsive {
+    border-radius: 1rem;
+    background: #ffffff;
+    border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 1rem;
+}
+
+.summary-grid .card {
+    background: #fff;
+    border: 1px solid rgba(15, 23, 42, 0.04);
+}
+
+.badge.bg-light {
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.btn-primary {
+    background-color: var(--cb-primary);
+    border-color: var(--cb-primary);
+}
+
+.btn-primary:hover {
+    background-color: var(--cb-primary-dark);
+    border-color: var(--cb-primary-dark);
+}
+
+.cb-footer {
+    background: #ffffff;
+    border-top: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.cb-footer .text-muted {
+    color: var(--cb-muted) !important;
+}
+
+@media (max-width: 767px) {
+    .dashboard-actions {
+        width: 100%;
+        flex-direction: column;
+    }
+
+    .dashboard-actions .btn {
+        width: 100%;
+    }
+}

@@ -1,0 +1,17 @@
+# Redirect all non-file/directory requests to the public folder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Allow direct access if the request already matches a real file or directory
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Otherwise forward into public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
+
+# Block hidden files and common project docs from the web server
+<FilesMatch "(^\.|\.md$|\.sql$|\.docx$)">
+    Require all denied
+</FilesMatch>
